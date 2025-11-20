@@ -44,21 +44,9 @@ export const products: Product[] = [
 
 export const teamMembers: TeamMember[] = [
   {
-    name: 'Ana García',
+    name: 'MARIANGEL ARTETA',
     role: 'CEO & Founder',
     imageUrl: getImage('team-1').imageUrl,
     imageHint: getImage('team-1').imageHint,
-  },
-  {
-    name: 'Luis Hernandez',
-    role: 'Lead Designer',
-    imageUrl: getImage('team-2').imageUrl,
-    imageHint: getImage('team-2').imageHint,
-  },
-  {
-    name: 'Carla Rossi',
-    role: 'Marketing Director',
-    imageUrl: getImage('team-3').imageUrl,
-    imageHint: getImage('team-3').imageHint,
-  },
+  }
 ];
