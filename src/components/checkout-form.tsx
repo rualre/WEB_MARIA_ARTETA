@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, Suspense } from 'react';
+import * as React from 'react';
 import { useSearchParams } from 'next/navigation';
 import { products } from '@/data/data';
 import { Button } from '@/components/ui/button';
