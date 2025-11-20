@@ -62,23 +62,12 @@ export default function Home() {
               El motor detrás de nuestra visión.
             </p>
           </div>
-          <div className="mt-12 grid grid-cols-1 gap-8 md:grid-cols-3">
+          <div className="mt-12 flex justify-center">
             {teamMembers.map((member) => (
-              <Card key={member.name} className="overflow-hidden text-center transition-transform duration-300 ease-in-out hover:scale-105 hover:shadow-xl">
-                <CardHeader className="p-0">
-                   <div className="aspect-square relative w-full">
-                    <Image
-                      src={member.imageUrl}
-                      alt={`Portrait of ${member.name}`}
-                      data-ai-hint={member.imageHint}
-                      fill
-                      className="object-cover"
-                    />
-                  </div>
-                </CardHeader>
+              <Card key={member.name} className="w-full max-w-sm text-center">
                 <CardContent className="p-6">
-                  <CardTitle className="text-xl">{member.name}</CardTitle>
-                  <p className="mt-1 text-primary font-medium">{member.role}</p>
+                  <CardTitle className="text-2xl">{member.name}</CardTitle>
+                  <p className="mt-2 text-primary font-semibold text-lg">{member.role}</p>
                 </CardContent>
               </Card>
             ))}
