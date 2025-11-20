@@ -11,6 +11,7 @@ const navLinks = [
   { href: "/", label: "Página de inicio" },
   { href: "/store", label: "Tienda en línea" },
   { href: "/contact", label: "Página de contacto" },
+  { href: "/dofa", label: "Análisis DOFA" },
 ];
 
 export function Header() {

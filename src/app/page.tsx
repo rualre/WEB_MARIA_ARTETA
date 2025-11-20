@@ -35,9 +35,9 @@ export default function Home() {
               <Link href="/store">Compra ahora</Link>
             </Button>
             <Button asChild size="lg" variant="outline" className="bg-transparent text-white border-white hover:bg-white hover:text-black">
-              <a href="/dofa_matriz.pdf" target="_blank" rel="noopener noreferrer">
+              <Link href="/dofa">
                 Análisis DOFA <ArrowRight className="ml-2 h-5 w-5" />
-              </a>
+              </Link>
             </Button>
           </div>
         </div>
