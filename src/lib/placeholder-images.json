@@ -1,3 +1,46 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-home",
+      "description": "A vibrant storefront display.",
+      "imageUrl": "https://images.unsplash.com/photo-1758672992749-3855de546662?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c3RvcmVmcm9udCUyMGZhc2hpb258ZW58MHx8fHwxNzYzNjA4MTE0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "storefront fashion"
+    },
+    {
+      "id": "product-1",
+      "description": "Stylish modern t-shirt.",
+      "imageUrl": "https://images.unsplash.com/photo-1643881080033-e67069c5e4df?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx0LXNoaXJ0JTIwY2xvdGhpbmd8ZW58MHx8fHwxNzYzNTg4MjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "t-shirt clothing"
+    },
+    {
+      "id": "product-2",
+      "description": "Comfortable and durable sneakers.",
+      "imageUrl": "https://images.unsplash.com/photo-1678802910315-b1bf6ca9f6a6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzbmVha2VycyUyMHNob2VzfGVufDB8fHx8MTc2MzUxMTE3OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sneakers shoes"
+    },
+    {
+      "id": "product-3",
+      "description": "Elegant leather backpack.",
+      "imageUrl": "https://images.unsplash.com/photo-1555779877-768c07113b4f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxiYWNrcGFjayUyMGFjY2Vzc29yeXxlbnwwfHx8fDE3NjM2MDgxMTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "backpack accessory"
+    },
+    {
+      "id": "team-1",
+      "description": "Portrait of a team member.",
+      "imageUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjM1ODUwMzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "team-2",
+      "description": "Portrait of a team member.",
+      "imageUrl": "https://images.unsplash.com/photo-1540569014015-19a7be504e3a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjM1ODUwMzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "team-3",
+      "description": "Portrait of a team member.",
+      "imageUrl": "https://images.unsplash.com/photo-1521119989659-a83eee488004?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjM1ODUwMzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    }
+  ]
 }
